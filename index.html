@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Reservas</title>
+  <link rel="stylesheet" type="text/css" href="style.css" media="">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Oswald:wght@200..700&display=swap" rel="stylesheet">
+</head>
+<body>
+<div class="fora">
+ <div class="reserva">
+  <h1>Reservar</h1>
+    <div class="input">
+      Nome <input id="nome" placeholder="Nome" class="caixaInput">
+      Quantidade de Pessoas<input id="qtde" type="number" placeholder="Quantidade" class="caixaInput">
+      Data da reserva<input id="data" type="date" class="caixaInput">
+      Horário<input id="hora" placeholder="Hora" class="caixaInput">
+      Área interna ou externa <input id="area" placeholder="Área" class="caixaInput">
+     
+    </div>
+    <button id="botao" onclick="criarReserva()">Salvar</button>
+    <hr>
+  </div>
+
+  
+  <div class="listada">            
+    <h2>Reservadas</h2>
+    <div id="lista">
+    
+  </div>
+</div>
+  <script src="script.js"></script>
+</body>
+</html>
+
